@@ -1,0 +1,3 @@
+float total = 25.5
+for i = 1 then { total = total / 2; continue; }
+if total <= 20 then return total else break

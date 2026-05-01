@@ -1,0 +1,32 @@
+# TOKEN_NAME REGEX [skip]
+# Priority is the order in this file: longest match first, then earliest token.
+SPACE [ \t\r\n]+ skip
+KW_IF if
+KW_THEN then
+KW_ELSE else
+KW_WHILE while
+KW_RETURN return
+KW_FOR for
+KW_BREAK break
+KW_CONTINUE continue
+KW_INT int
+KW_FLOAT float
+ID [A-Za-z][A-Za-z0-9_]*
+NUM [0-9]+(\.[0-9]+)?
+OP_PLUS \+
+OP_MINUS -
+OP_MUL \*
+OP_DIV /
+EQ ==
+NE !=
+LE <=
+GE >=
+ASSIGN =
+LT <
+GT >
+LPAREN \(
+RPAREN \)
+LBRACE \{
+RBRACE \}
+SEMI ;
+COMMA ,
